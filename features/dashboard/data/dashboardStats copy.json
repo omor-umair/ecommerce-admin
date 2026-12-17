@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "period": "Last 30 days",
+    "currency": "USD"
+  },
+  "stats": [
+    {
+      "id": "revenue",
+      "key": "revenue",
+      "title": "Total Revenue",
+      "value": 542850,
+      "format": "currency",
+      "changePercent": 15.4,
+      "hint": "Avg. order USD 2,610",
+      "href": "/orders"
+    },
+    {
+      "id": "orders",
+      "key": "orders",
+      "title": "Total Orders",
+      "value": 912,
+      "format": "number",
+      "changePercent": 9.2,
+      "hint": "58 pending fulfillment",
+      "href": "/orders"
+    },
+    {
+      "id": "pending-orders",
+      "key": "pending_orders",
+      "title": "Pending Orders",
+      "value": 58,
+      "format": "number",
+      "changePercent": -4.1,
+      "hint": "16 ready to pack",
+      "href": "/orders"
+    },
+    {
+      "id": "users",
+      "key": "users",
+      "title": "Total Users",
+      "value": 3420,
+      "format": "number",
+      "changePercent": 12.8,
+      "hint": "238 new this month",
+      "href": "/users"
+    },
+    {
+      "id": "products",
+      "key": "products",
+      "title": "Total Products",
+      "value": 64,
+      "format": "number",
+      "changePercent": 6.7,
+      "hint": "7 low stock alerts",
+      "href": "/products"
+    },
+    {
+      "id": "categories",
+      "key": "categories",
+      "title": "Total Category",
+      "value": 10,
+      "format": "number",
+      "changePercent": 0.0,
+      "hint": "28 active sub-categories",
+      "href": "/categories"
+    }
+  ]
+}

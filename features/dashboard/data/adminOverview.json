@@ -1,0 +1,84 @@
+{
+  "metrics": [
+    {
+      "id": "revenue",
+      "title": "Total Revenue",
+      "value": 45280.50,
+      "formattedValue": "$45,280.50",
+      "change": 12.5,
+      "trend": "up",
+      "icon": "revenue",
+      "color": "emerald"
+    },
+    {
+      "id": "orders",
+      "title": "Total Orders",
+      "value": 837,
+      "formattedValue": "837",
+      "change": 8.2,
+      "trend": "up",
+      "icon": "orders",
+      "color": "blue"
+    },
+    {
+      "id": "users",
+      "title": "Total Users",
+      "value": 3209,
+      "formattedValue": "3,209",
+      "change": 5.1,
+      "trend": "up",
+      "icon": "users",
+      "color": "indigo"
+    },
+    {
+      "id": "products",
+      "title": "Total Products",
+      "value": 50,
+      "formattedValue": "50",
+      "change": 2.1,
+      "trend": "down",
+      "icon": "products",
+      "color": "purple"
+    },
+    {
+      "id": "aov",
+      "title": "Avg Order Value",
+      "value": 54.10,
+      "formattedValue": "$54.10",
+      "change": 5.7,
+      "trend": "up",
+      "icon": "aov",
+      "color": "orange"
+    },
+    {
+      "id": "conversion",
+      "title": "Conversion Rate",
+      "value": 3.24,
+      "formattedValue": "3.24%",
+      "change": 1.2,
+      "trend": "down",
+      "icon": "conversion",
+      "color": "teal"
+    },
+    {
+      "id": "pending",
+      "title": "Pending Orders",
+      "value": 23,
+      "formattedValue": "23",
+      "change": 3.4,
+      "trend": "up",
+      "icon": "pending",
+      "color": "amber"
+    },
+    {
+      "id": "category",
+      "title": "Total Category",
+      "value": 8,
+      "formattedValue": "8",
+      "change": 0,
+      "trend": "neutral",
+      "icon": "category",
+      "color": "pink"
+    }
+  ]
+}

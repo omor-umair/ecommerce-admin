@@ -1,0 +1,1995 @@
+[
+  {
+    "id": "prd-001",
+    "sku": "ELEC-NC-HP-BLK",
+    "name": "Wireless Noise Cancelling Headphones",
+    "brand": "SoundCore",
+    "category": "Electronics",
+    "subCategory": "Audio",
+    "images": [
+      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600",
+      "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=600"
+    ],
+    "price": 299.99,
+    "compareAtPrice": 349.99,
+    "discountPercent": 14,
+    "salesCount": 1240,
+    "stock": 120,
+    "rating": 4.6,
+    "createdAt": "2026-01-15T08:30:00Z",
+    "updatedAt": "2026-04-20T10:15:00Z"
+  },
+  {
+    "id": "prd-002",
+    "sku": "ELEC-SW-PRO-SLV",
+    "name": "Smart Fitness Watch Pro",
+    "brand": "FitBit",
+    "category": "Electronics",
+    "subCategory": "Wearables",
+    "images": [
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600",
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600"
+    ],
+    "price": 199.50,
+    "compareAtPrice": 249.00,
+    "discountPercent": 20,
+    "salesCount": 890,
+    "stock": 85,
+    "rating": 4.4,
+    "createdAt": "2026-01-16T09:00:00Z",
+    "updatedAt": "2026-04-18T14:20:00Z"
+  },
+  {
+    "id": "prd-003",
+    "sku": "ELEC-AC-4K-BLK",
+    "name": "4K Ultra HD Action Camera",
+    "brand": "GoPro",
+    "category": "Electronics",
+    "subCategory": "Cameras",
+    "images": [
+      "https://unsplash.com/photos/o0EPM9elszA/download?w=600"
+    ],
+    "price": 149.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 560,
+    "stock": 45,
+    "rating": 4.5,
+    "createdAt": "2026-01-17T10:15:00Z",
+    "updatedAt": "2026-04-15T09:30:00Z"
+  },
+  {
+    "id": "prd-004",
+    "sku": "ELEC-SPK-BT-BLU",
+    "name": "Portable Bluetooth Speaker",
+    "brand": "JBL",
+    "category": "Electronics",
+    "subCategory": "Audio",
+    "images": [
+      "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600",
+      "https://images.unsplash.com/photo-1589003077984-894e133dabab?w=600"
+    ],
+    "price": 79.99,
+    "compareAtPrice": 99.99,
+    "discountPercent": 20,
+    "salesCount": 2100,
+    "stock": 200,
+    "rating": 4.7,
+    "createdAt": "2026-01-18T11:00:00Z",
+    "updatedAt": "2026-04-22T16:45:00Z"
+  },
+  {
+    "id": "prd-005",
+    "sku": "ELEC-CBL-USBC-2M",
+    "name": "USB-C Fast Charging Cable 2m",
+    "brand": "Anker",
+    "category": "Accessories",
+    "subCategory": "Cables",
+    "images": [
+      "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=600",
+      "https://images.unsplash.com/photo-1610792516307-ea5acd9c3b00?w=600"
+    ],
+    "price": 12.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 5400,
+    "stock": 500,
+    "rating": 4.8,
+    "createdAt": "2026-01-19T12:30:00Z",
+    "updatedAt": "2026-04-25T08:00:00Z"
+  },
+  {
+    "id": "prd-006",
+    "sku": "ELEC-KB-MECH-RGB",
+    "name": "Mechanical Gaming Keyboard RGB",
+    "brand": "Logitech",
+    "category": "Electronics",
+    "subCategory": "Peripherals",
+    "images": [
+      "https://unsplash.com/photos/0OZZTJJnE2g/download?w=600"
+    ],
+    "price": 89.99,
+    "compareAtPrice": 119.99,
+    "discountPercent": 25,
+    "salesCount": 780,
+    "stock": 60,
+    "rating": 4.5,
+    "createdAt": "2026-01-20T14:00:00Z",
+    "updatedAt": "2026-04-19T11:20:00Z"
+  },
+  {
+    "id": "prd-007",
+    "sku": "ELEC-MS-WRLS-BLK",
+    "name": "Wireless Ergonomic Mouse",
+    "brand": "Logitech",
+    "category": "Accessories",
+    "subCategory": "Peripherals",
+    "images": [
+      "https://unsplash.com/photos/JVUqiEc2Svc/download?w=600"
+    ],
+    "price": 45.00,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 1560,
+    "stock": 150,
+    "rating": 4.3,
+    "createdAt": "2026-01-21T15:30:00Z",
+    "updatedAt": "2026-04-21T13:10:00Z"
+  },
+  {
+    "id": "prd-008",
+    "sku": "ELEC-PB-20K-BLK",
+    "name": "Portable Power Bank 20000mAh",
+    "brand": "Anker",
+    "category": "Accessories",
+    "subCategory": "Power",
+    "images": [
+      "https://images.unsplash.com/photo-1609592424824-9a6a6d6c6e6e?w=600",
+      "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=600"
+    ],
+    "price": 39.99,
+    "compareAtPrice": 49.99,
+    "discountPercent": 20,
+    "salesCount": 3200,
+    "stock": 300,
+    "rating": 4.6,
+    "createdAt": "2026-01-22T16:00:00Z",
+    "updatedAt": "2026-04-24T10:30:00Z"
+  },
+  {
+    "id": "prd-009",
+    "sku": "ELEC-HUB-SMART-WHT",
+    "name": "Smart Home Hub Voice Assistant",
+    "brand": "Amazon",
+    "category": "Electronics",
+    "subCategory": "Smart Home",
+    "images": [
+      "https://unsplash.com/photos/JxgSbyAqUlk/download?w=600"
+    ],
+    "price": 129.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 340,
+    "stock": 0,
+    "rating": 4.1,
+    "createdAt": "2026-01-23T17:15:00Z",
+    "updatedAt": "2026-03-10T09:00:00Z"
+  },
+  {
+    "id": "prd-010",
+    "sku": "ELEC-EB-NC-BLK",
+    "name": "Noise Cancelling Earbuds",
+    "brand": "Sony",
+    "category": "Electronics",
+    "subCategory": "Audio",
+    "images": [
+      "https://unsplash.com/photos/-d-MoiV98pc/download?w=600"
+    ],
+    "price": 159.99,
+    "compareAtPrice": 199.99,
+    "discountPercent": 20,
+    "salesCount": 1890,
+    "stock": 95,
+    "rating": 4.7,
+    "createdAt": "2026-01-24T08:45:00Z",
+    "updatedAt": "2026-04-23T12:00:00Z"
+  },
+  {
+    "id": "prd-011",
+    "sku": "CLTH-TS-COT-WHT",
+    "name": "Men's Classic Cotton T-Shirt",
+    "brand": "Uniqlo",
+    "category": "Fashion",
+    "subCategory": "Men Tops",
+    "images": [
+      "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600",
+      "https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=600"
+    ],
+    "price": 19.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 4300,
+    "stock": 400,
+    "rating": 4.4,
+    "createdAt": "2026-01-25T09:30:00Z",
+    "updatedAt": "2026-04-26T14:00:00Z"
+  },
+  {
+    "id": "prd-012",
+    "sku": "CLTH-JN-HW-BLU",
+    "name": "Women's High Waist Jeans",
+    "brand": "Levi's",
+    "category": "Fashion",
+    "subCategory": "Women Bottoms",
+    "images": [
+      "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=600",
+      "https://images.unsplash.com/photo-1475178626620-a4d074967452?w=600"
+    ],
+    "price": 49.99,
+    "compareAtPrice": 69.99,
+    "discountPercent": 29,
+    "salesCount": 2100,
+    "stock": 180,
+    "rating": 4.5,
+    "createdAt": "2026-01-26T10:00:00Z",
+    "updatedAt": "2026-04-20T15:30:00Z"
+  },
+  {
+    "id": "prd-013",
+    "sku": "CLTH-SH-RUN-BLK",
+    "name": "Running Shoes Lightweight",
+    "brand": "Nike",
+    "category": "Fashion",
+    "subCategory": "Footwear",
+    "images": [
+      "https://unsplash.com/photos/YzjKW8VPAto/download?w=600"
+    ],
+    "price": 89.99,
+    "compareAtPrice": 119.99,
+    "discountPercent": 25,
+    "salesCount": 1670,
+    "stock": 75,
+    "rating": 4.6,
+    "createdAt": "2026-01-27T11:15:00Z",
+    "updatedAt": "2026-04-22T09:45:00Z"
+  },
+  {
+    "id": "prd-014",
+    "sku": "CLTH-WL-RFID-BRN",
+    "name": "Leather Wallet RFID Blocking",
+    "brand": "Fossil",
+    "category": "Accessories",
+    "subCategory": "Wallets",
+    "images": [
+      "https://unsplash.com/photos/WiB6snNYi4k/download?w=600"
+    ],
+    "price": 29.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 980,
+    "stock": 220,
+    "rating": 4.2,
+    "createdAt": "2026-01-28T12:00:00Z",
+    "updatedAt": "2026-04-18T16:20:00Z"
+  },
+  {
+    "id": "prd-015",
+    "sku": "CLTH-JK-PUF-BLK",
+    "name": "Winter Puffer Jacket",
+    "brand": "The North Face",
+    "category": "Fashion",
+    "subCategory": "Men Winter Wear",
+    "images": [
+      "https://images.unsplash.com/photo-1544923246-77307dd654cb?w=600",
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600"
+    ],
+    "price": 129.99,
+    "compareAtPrice": 179.99,
+    "discountPercent": 28,
+    "salesCount": 450,
+    "stock": 50,
+    "rating": 4.5,
+    "createdAt": "2026-01-29T13:30:00Z",
+    "updatedAt": "2026-04-10T10:00:00Z"
+  },
+  {
+    "id": "prd-016",
+    "sku": "CLTH-PL-COT-NVY",
+    "name": "Cotton Polo Shirt",
+    "brand": "Ralph Lauren",
+    "category": "Fashion",
+    "subCategory": "Men Tops",
+    "images": [
+      "https://images.unsplash.com/photo-1625910513391-2c2c3e5c5b1a?w=600",
+      "https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?w=600"
+    ],
+    "price": 34.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 1320,
+    "stock": 160,
+    "rating": 4.3,
+    "createdAt": "2026-01-30T14:00:00Z",
+    "updatedAt": "2026-04-19T11:30:00Z"
+  },
+  {
+    "id": "prd-017",
+    "sku": "CLTH-DR-FLR-PNK",
+    "name": "Summer Floral Dress",
+    "brand": "Zara",
+    "category": "Fashion",
+    "subCategory": "Women Dresses",
+    "images": [
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600",
+      "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=600"
+    ],
+    "price": 59.99,
+    "compareAtPrice": 79.99,
+    "discountPercent": 25,
+    "salesCount": 760,
+    "stock": 90,
+    "rating": 4.1,
+    "createdAt": "2026-02-01T08:30:00Z",
+    "updatedAt": "2026-04-15T14:00:00Z"
+  },
+  {
+    "id": "prd-018",
+    "sku": "CLTH-SK-SPT-5PK",
+    "name": "Sports Socks 5-Pack",
+    "brand": "Nike",
+    "category": "Fashion",
+    "subCategory": "Accessories",
+    "images": [
+      "https://images.unsplash.com/photo-1586350977771-b3b0abd50c82?w=600",
+      "https://images.unsplash.com/photo-1556906781-9a412961c28c?w=600"
+    ],
+    "price": 14.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 3800,
+    "stock": 600,
+    "rating": 4.5,
+    "createdAt": "2026-02-02T09:15:00Z",
+    "updatedAt": "2026-04-25T08:30:00Z"
+  },
+  {
+    "id": "prd-019",
+    "sku": "CLTH-CP-BSB-BLK",
+    "name": "Baseball Cap Adjustable",
+    "brand": "New Era",
+    "category": "Fashion",
+    "subCategory": "Accessories",
+    "images": [
+      "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=600",
+      "https://images.unsplash.com/photo-1521369909029-2afed882baee?w=600"
+    ],
+    "price": 24.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 2100,
+    "stock": 350,
+    "rating": 4.2,
+    "createdAt": "2026-02-03T10:00:00Z",
+    "updatedAt": "2026-04-21T09:00:00Z"
+  },
+  {
+    "id": "prd-020",
+    "sku": "CLTH-SCF-SLK-RED",
+    "name": "Silk Neck Scarf",
+    "brand": "Hermès",
+    "category": "Fashion",
+    "subCategory": "Accessories",
+    "images": [
+      "https://images.unsplash.com/photo-1601924994987-69e26d50dc26?w=600",
+      "https://images.unsplash.com/photo-1584030373081-f37b7bb4fa8e?w=600"
+    ],
+    "price": 39.99,
+    "compareAtPrice": 49.99,
+    "discountPercent": 20,
+    "salesCount": 320,
+    "stock": 70,
+    "rating": 4.4,
+    "createdAt": "2026-02-04T11:30:00Z",
+    "updatedAt": "2026-03-28T15:00:00Z"
+  },
+  {
+    "id": "prd-021",
+    "sku": "HOME-CK-SS-10PC",
+    "name": "Stainless Steel Cookware Set",
+    "brand": "All-Clad",
+    "category": "Home & Kitchen",
+    "subCategory": "Cookware",
+    "images": [
+      "https://images.unsplash.com/photo-1584990347449-a4b4c2c2c2c2?w=600",
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600"
+    ],
+    "price": 189.99,
+    "compareAtPrice": 249.99,
+    "discountPercent": 24,
+    "salesCount": 280,
+    "stock": 35,
+    "rating": 4.7,
+    "createdAt": "2026-02-05T12:00:00Z",
+    "updatedAt": "2026-04-12T10:30:00Z"
+  },
+  {
+    "id": "prd-022",
+    "sku": "HOME-VC-ROBOT-BLK",
+    "name": "Robot Vacuum Cleaner",
+    "brand": "iRobot",
+    "category": "Home Appliances",
+    "subCategory": "Cleaning",
+    "images": [
+      "https://images.unsplash.com/photo-1589739900266-43b2843f4c12?w=600",
+      "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600"
+    ],
+    "price": 349.99,
+    "compareAtPrice": 399.99,
+    "discountPercent": 13,
+    "salesCount": 520,
+    "stock": 28,
+    "rating": 4.6,
+    "createdAt": "2026-02-06T13:15:00Z",
+    "updatedAt": "2026-04-16T11:00:00Z"
+  },
+  {
+    "id": "prd-023",
+    "sku": "HOME-PL-MEM-WHT",
+    "name": "Memory Foam Pillow",
+    "brand": "Tempur-Pedic",
+    "category": "Home & Kitchen",
+    "subCategory": "Bedding",
+    "images": [
+      "https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?w=600",
+      "https://images.unsplash.com/photo-1629949009765-40fc74c9ec21?w=600"
+    ],
+    "price": 44.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 1450,
+    "stock": 210,
+    "rating": 4.4,
+    "createdAt": "2026-02-07T14:00:00Z",
+    "updatedAt": "2026-04-20T13:45:00Z"
+  },
+  {
+    "id": "prd-024",
+    "sku": "HOME-MG-CER-4PC",
+    "name": "Ceramic Coffee Mug Set of 4",
+    "brand": "Le Creuset",
+    "category": "Home & Kitchen",
+    "subCategory": "Tableware",
+    "images": [
+      "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=600",
+      "https://images.unsplash.com/photo-1577937927133-66ef06acdf18?w=600"
+    ],
+    "price": 29.99,
+    "compareAtPrice": 39.99,
+    "discountPercent": 25,
+    "salesCount": 890,
+    "stock": 150,
+    "rating": 4.5,
+    "createdAt": "2026-02-08T15:30:00Z",
+    "updatedAt": "2026-04-22T14:20:00Z"
+  },
+  {
+    "id": "prd-025",
+    "sku": "HOME-AP-HEPA-WHT",
+    "name": "Air Purifier HEPA Filter",
+    "brand": "Dyson",
+    "category": "Home Appliances",
+    "subCategory": "Air Quality",
+    "images": [
+      "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=600",
+      "https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?w=600"
+    ],
+    "price": 159.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 340,
+    "stock": 42,
+    "rating": 4.3,
+    "createdAt": "2026-02-09T16:00:00Z",
+    "updatedAt": "2026-04-18T15:00:00Z"
+  },
+  {
+    "id": "prd-026",
+    "sku": "HOME-KT-ELEC-17L",
+    "name": "Electric Kettle 1.7L",
+    "brand": "Philips",
+    "category": "Home Appliances",
+    "subCategory": "Kitchen",
+    "images": [
+      "https://images.unsplash.com/photo-1594213114663-d94db9b17125?w=600",
+      "https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=600"
+    ],
+    "price": 34.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 1780,
+    "stock": 120,
+    "rating": 4.4,
+    "createdAt": "2026-02-10T08:45:00Z",
+    "updatedAt": "2026-04-23T09:15:00Z"
+  },
+  {
+    "id": "prd-027",
+    "sku": "HOME-PN-NS-28CM",
+    "name": "Non-Stick Frying Pan 28cm",
+    "brand": "T-fal",
+    "category": "Home & Kitchen",
+    "subCategory": "Cookware",
+    "images": [
+      "https://images.unsplash.com/photo-1585515320310-259814833e62?w=600",
+      "https://images.unsplash.com/photo-1556911220-bff31c812dba?w=600"
+    ],
+    "price": 39.99,
+    "compareAtPrice": 54.99,
+    "discountPercent": 27,
+    "salesCount": 1260,
+    "stock": 95,
+    "rating": 4.3,
+    "createdAt": "2026-02-11T09:30:00Z",
+    "updatedAt": "2026-04-21T10:45:00Z"
+  },
+  {
+    "id": "prd-028",
+    "sku": "HOME-CB-BMB-3PC",
+    "name": "Bamboo Cutting Board Set",
+    "brand": "OXO",
+    "category": "Home & Kitchen",
+    "subCategory": "Kitchen Tools",
+    "images": [
+      "https://images.unsplash.com/photo-1590794056226-79ef3a8147e1?w=600",
+      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600"
+    ],
+    "price": 22.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 1950,
+    "stock": 180,
+    "rating": 4.6,
+    "createdAt": "2026-02-12T10:00:00Z",
+    "updatedAt": "2026-04-24T11:30:00Z"
+  },
+  {
+    "id": "prd-029",
+    "sku": "HOME-LP-DSK-BLK",
+    "name": "LED Desk Lamp Dimmable",
+    "brand": "BenQ",
+    "category": "Home & Kitchen",
+    "subCategory": "Lighting",
+    "images": [
+      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=600",
+      "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?w=600"
+    ],
+    "price": 49.99,
+    "compareAtPrice": 64.99,
+    "discountPercent": 23,
+    "salesCount": 670,
+    "stock": 88,
+    "rating": 4.4,
+    "createdAt": "2026-02-13T11:15:00Z",
+    "updatedAt": "2026-04-19T12:00:00Z"
+  },
+  {
+    "id": "prd-030",
+    "sku": "HOME-TW-COT-6PC",
+    "name": "Cotton Bath Towel Set 6-Piece",
+    "brand": "Brooklinen",
+    "category": "Home & Kitchen",
+    "subCategory": "Bath",
+    "images": [
+      "https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?w=600",
+      "https://images.unsplash.com/photo-1629949009765-40fc74c9ec21?w=600"
+    ],
+    "price": 54.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 1120,
+    "stock": 110,
+    "rating": 4.5,
+    "createdAt": "2026-02-14T12:00:00Z",
+    "updatedAt": "2026-04-22T13:15:00Z"
+  },
+  {
+    "id": "prd-031",
+    "sku": "BEAUTY-SR-VTC-30ML",
+    "name": "Vitamin C Serum 30ml",
+    "brand": "The Ordinary",
+    "category": "Beauty",
+    "subCategory": "Skincare",
+    "images": [
+      "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=600",
+      "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600"
+    ],
+    "price": 24.99,
+    "compareAtPrice": 34.99,
+    "discountPercent": 29,
+    "salesCount": 3400,
+    "stock": 260,
+    "rating": 4.5,
+    "createdAt": "2026-02-15T13:30:00Z",
+    "updatedAt": "2026-04-25T14:30:00Z"
+  },
+  {
+    "id": "prd-032",
+    "sku": "BEAUTY-CR-MST-50ML",
+    "name": "Moisturizing Face Cream",
+    "brand": "CeraVe",
+    "category": "Beauty",
+    "subCategory": "Skincare",
+    "images": [
+      "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=600",
+      "https://images.unsplash.com/photo-1570194065650-d99fb4bedf0a?w=600"
+    ],
+    "price": 32.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 2800,
+    "stock": 190,
+    "rating": 4.6,
+    "createdAt": "2026-02-16T14:00:00Z",
+    "updatedAt": "2026-04-23T15:45:00Z"
+  },
+  {
+    "id": "prd-033",
+    "sku": "BEAUTY-TB-ELEC-BLK",
+    "name": "Electric Toothbrush Rechargeable",
+    "brand": "Oral-B",
+    "category": "Personal Care",
+    "subCategory": "Oral Care",
+    "images": [
+      "https://images.unsplash.com/photo-1559591930-4b6c7b5b0e5e?w=600",
+      "https://images.unsplash.com/photo-1607613009820-a29f7bb81c04?w=600"
+    ],
+    "price": 79.99,
+    "compareAtPrice": 99.99,
+    "discountPercent": 20,
+    "salesCount": 890,
+    "stock": 65,
+    "rating": 4.4,
+    "createdAt": "2026-02-17T15:15:00Z",
+    "updatedAt": "2026-04-20T16:00:00Z"
+  },
+  {
+    "id": "prd-034",
+    "sku": "BEAUTY-HD-ION-1800W",
+    "name": "Hair Dryer Ionic 1800W",
+    "brand": "Dyson",
+    "category": "Personal Care",
+    "subCategory": "Hair Care",
+    "images": [
+      "https://images.unsplash.com/photo-1522338140262-f46f5913618a?w=600",
+      "https://images.unsplash.com/photo-1585232004423-244e0e6904e3?w=600"
+    ],
+    "price": 59.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 560,
+    "stock": 55,
+    "rating": 4.3,
+    "createdAt": "2026-02-18T16:00:00Z",
+    "updatedAt": "2026-04-17T09:30:00Z"
+  },
+  {
+    "id": "prd-035",
+    "sku": "BEAUTY-PF-EDP-50ML",
+    "name": "Perfume Eau de Parfum 50ml",
+    "brand": "Chanel",
+    "category": "Beauty",
+    "subCategory": "Fragrance",
+    "images": [
+      "https://images.unsplash.com/photo-1541643600914-78b084683601?w=600",
+      "https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=600"
+    ],
+    "price": 89.99,
+    "compareAtPrice": 120.00,
+    "discountPercent": 25,
+    "salesCount": 420,
+    "stock": 40,
+    "rating": 4.7,
+    "createdAt": "2026-02-19T08:30:00Z",
+    "updatedAt": "2026-04-14T10:00:00Z"
+  },
+  {
+    "id": "prd-036",
+    "sku": "BEAUTY-SS-SPF50-50ML",
+    "name": "Sunscreen SPF 50",
+    "brand": "La Roche-Posay",
+    "category": "Beauty",
+    "subCategory": "Skincare",
+    "images": [
+      "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=600",
+      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=600"
+    ],
+    "price": 18.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 4100,
+    "stock": 320,
+    "rating": 4.8,
+    "createdAt": "2026-02-20T09:00:00Z",
+    "updatedAt": "2026-04-26T11:00:00Z"
+  },
+  {
+    "id": "prd-037",
+    "sku": "BEAUTY-LB-3PK",
+    "name": "Lip Balm Set 3-Pack",
+    "brand": "Burt's Bees",
+    "category": "Beauty",
+    "subCategory": "Skincare",
+    "images": [
+      "https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=600",
+      "https://images.unsplash.com/photo-1591360236480-4b1c2c2c2c2c?w=600"
+    ],
+    "price": 12.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 5200,
+    "stock": 400,
+    "rating": 4.5,
+    "createdAt": "2026-02-21T10:15:00Z",
+    "updatedAt": "2026-04-25T12:30:00Z"
+  },
+  {
+    "id": "prd-038",
+    "sku": "BEAUTY-BR-MK-10PC",
+    "name": "Makeup Brush Set 10-Piece",
+    "brand": "MAC",
+    "category": "Beauty",
+    "subCategory": "Makeup",
+    "images": [
+      "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600",
+      "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600"
+    ],
+    "price": 34.99,
+    "compareAtPrice": 44.99,
+    "discountPercent": 22,
+    "salesCount": 760,
+    "stock": 130,
+    "rating": 4.4,
+    "createdAt": "2026-02-22T11:00:00Z",
+    "updatedAt": "2026-04-18T13:00:00Z"
+  },
+  {
+    "id": "prd-039",
+    "sku": "BEAUTY-NP-6CLR",
+    "name": "Nail Polish Set 6 Colors",
+    "brand": "OPI",
+    "category": "Beauty",
+    "subCategory": "Makeup",
+    "images": [
+      "https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600",
+      "https://images.unsplash.com/photo-1519014816548-bf5fe059798b?w=600"
+    ],
+    "price": 22.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 890,
+    "stock": 170,
+    "rating": 4.2,
+    "createdAt": "2026-02-23T12:30:00Z",
+    "updatedAt": "2026-04-19T14:15:00Z"
+  },
+  {
+    "id": "prd-040",
+    "sku": "BEAUTY-TR-BRD-BLK",
+    "name": "Beard Trimmer Cordless",
+    "brand": "Philips",
+    "category": "Personal Care",
+    "subCategory": "Grooming",
+    "images": [
+      "https://images.unsplash.com/photo-1621607512214-68297480165e?w=600",
+      "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=600"
+    ],
+    "price": 49.99,
+    "compareAtPrice": 64.99,
+    "discountPercent": 23,
+    "salesCount": 1340,
+    "stock": 80,
+    "rating": 4.3,
+    "createdAt": "2026-02-24T13:00:00Z",
+    "updatedAt": "2026-04-21T15:30:00Z"
+  },
+  {
+    "id": "prd-041",
+    "sku": "BOOK-LS-EN",
+    "name": "The Lean Startup Book",
+    "brand": "Crown Business",
+    "category": "Books",
+    "subCategory": "Business",
+    "images": [
+      "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=600",
+      "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=600"
+    ],
+    "price": 16.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 2300,
+    "stock": 300,
+    "rating": 4.6,
+    "createdAt": "2026-02-25T14:15:00Z",
+    "updatedAt": "2026-04-24T16:00:00Z"
+  },
+  {
+    "id": "prd-042",
+    "sku": "BOOK-AH-HC",
+    "name": "Atomic Habits Hardcover",
+    "brand": "Avery",
+    "category": "Books",
+    "subCategory": "Self-Help",
+    "images": [
+      "https://images.unsplash.com/photo-1532012197267-da84d127e765?w=600",
+      "https://images.unsplash.com/photo-1495446815901-a7297e633e8d?w=600"
+    ],
+    "price": 21.99,
+    "compareAtPrice": 27.99,
+    "discountPercent": 21,
+    "salesCount": 4500,
+    "stock": 250,
+    "rating": 4.8,
+    "createdAt": "2026-02-26T15:00:00Z",
+    "updatedAt": "2026-04-26T09:00:00Z"
+  },
+  {
+    "id": "prd-043",
+    "sku": "BOOK-CC-PB",
+    "name": "Clean Code Programming Guide",
+    "brand": "Prentice Hall",
+    "category": "Books",
+    "subCategory": "Technology",
+    "images": [
+      "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600",
+      "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=600"
+    ],
+    "price": 34.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 1200,
+    "stock": 120,
+    "rating": 4.7,
+    "createdAt": "2026-02-27T16:30:00Z",
+    "updatedAt": "2026-04-20T10:30:00Z"
+  },
+  {
+    "id": "prd-044",
+    "sku": "BOOK-SP-PB",
+    "name": "Sapiens A Brief History",
+    "brand": "Harper",
+    "category": "Books",
+    "subCategory": "History",
+    "images": [
+      "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=600",
+      "https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=600"
+    ],
+    "price": 18.99,
+    "compareAtPrice": 24.99,
+    "discountPercent": 24,
+    "salesCount": 3100,
+    "stock": 180,
+    "rating": 4.6,
+    "createdAt": "2026-02-28T08:00:00Z",
+    "updatedAt": "2026-04-22T11:15:00Z"
+  },
+  {
+    "id": "prd-045",
+    "sku": "BOOK-PM-HC",
+    "name": "The Psychology of Money",
+    "brand": "Harriman House",
+    "category": "Books",
+    "subCategory": "Finance",
+    "images": [
+      "https://images.unsplash.com/photo-1553729459-efe14ef6055d?w=600",
+      "https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?w=600"
+    ],
+    "price": 15.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 3900,
+    "stock": 220,
+    "rating": 4.7,
+    "createdAt": "2026-03-01T09:30:00Z",
+    "updatedAt": "2026-04-25T13:00:00Z"
+  },
+  {
+    "id": "prd-046",
+    "sku": "STAT-JN-LTH-A5",
+    "name": "Notebook Leather Journal A5",
+    "brand": "Moleskine",
+    "category": "Stationery",
+    "subCategory": "Notebooks",
+    "images": [
+      "https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=600",
+      "https://images.unsplash.com/photo-1517842645767-c639042777db?w=600"
+    ],
+    "price": 24.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 1560,
+    "stock": 5,
+    "rating": 4.4,
+    "createdAt": "2026-03-02T10:00:00Z",
+    "updatedAt": "2026-04-23T14:30:00Z"
+  },
+  {
+    "id": "prd-047",
+    "sku": "STAT-PN-GEL-12CLR",
+    "name": "Gel Pen Set 12 Colors",
+    "brand": "Pilot",
+    "category": "Stationery",
+    "subCategory": "Pens",
+    "images": [
+      "https://images.unsplash.com/photo-1585336261022-680e295ce3fe?w=600",
+      "https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?w=600"
+    ],
+    "price": 14.99,
+    "compareAtPrice": 19.99,
+    "discountPercent": 25,
+    "salesCount": 2800,
+    "stock": 350,
+    "rating": 4.5,
+    "createdAt": "2026-03-03T11:15:00Z",
+    "updatedAt": "2026-04-24T15:00:00Z"
+  },
+  {
+    "id": "prd-048",
+    "sku": "STAT-OR-BMB-DSK",
+    "name": "Desk Organizer Bamboo",
+    "brand": "Simple Houseware",
+    "category": "Office",
+    "subCategory": "Desk Accessories",
+    "images": [
+      "https://images.unsplash.com/photo-1497215728101-856f4ea42174?w=600",
+      "https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?w=600"
+    ],
+    "price": 29.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 780,
+    "stock": 10,
+    "rating": 4.2,
+    "createdAt": "2026-03-04T12:00:00Z",
+    "updatedAt": "2026-04-20T16:15:00Z"
+  },
+  {
+    "id": "prd-049",
+    "sku": "STAT-SN-12PD",
+    "name": "Sticky Notes 12 Pads",
+    "brand": "Post-it",
+    "category": "Stationery",
+    "subCategory": "Paper",
+    "images": [
+      "https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=600",
+      "https://images.unsplash.com/photo-1517842645767-c639042777db?w=600"
+    ],
+    "price": 9.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 4500,
+    "stock": 500,
+    "rating": 4.6,
+    "createdAt": "2026-03-05T13:30:00Z",
+    "updatedAt": "2026-04-26T08:30:00Z"
+  },
+  {
+    "id": "prd-050",
+    "sku": "STAT-HL-6CLR",
+    "name": "Highlighter Set 6 Colors",
+    "brand": "Sharpie",
+    "category": "Stationery",
+    "subCategory": "Pens",
+    "images": [
+      "https://images.unsplash.com/photo-1585336261022-680e295ce3fe?w=600",
+      "https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?w=600"
+    ],
+    "price": 8.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 3800,
+    "stock": 9,
+    "rating": 4.4,
+    "createdAt": "2026-03-06T14:00:00Z",
+    "updatedAt": "2026-04-25T10:00:00Z"
+  },
+  {
+    "id": "prd-051",
+    "sku": "SPRT-YG-NS-6MM",
+    "name": "Yoga Mat Non-Slip 6mm",
+    "brand": "Lululemon",
+    "category": "Sports",
+    "subCategory": "Yoga",
+    "images": [
+      "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=600",
+      "https://images.unsplash.com/photo-1592432678016-e910b452f9a2?w=600"
+    ],
+    "price": 39.99,
+    "compareAtPrice": 49.99,
+    "discountPercent": 20,
+    "salesCount": 1670,
+    "stock": 140,
+    "rating": 4.5,
+    "createdAt": "2026-03-07T15:15:00Z",
+    "updatedAt": "2026-04-22T11:00:00Z"
+  },
+  {
+    "id": "prd-052",
+    "sku": "SPRT-DB-ADJ-20KG",
+    "name": "Adjustable Dumbbell Set 20kg",
+    "brand": "Bowflex",
+    "category": "Sports",
+    "subCategory": "Strength Training",
+    "images": [
+      "https://images.unsplash.com/photo-1638536532686-d610adfc8e5c?w=600",
+      "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600"
+    ],
+    "price": 149.99,
+    "compareAtPrice": 199.99,
+    "discountPercent": 25,
+    "salesCount": 340,
+    "stock": 0,
+    "rating": 4.6,
+    "createdAt": "2026-03-08T16:00:00Z",
+    "updatedAt": "2026-04-15T12:30:00Z"
+  },
+  {
+    "id": "prd-053",
+    "sku": "SPRT-RB-5PC",
+    "name": "Resistance Bands Set 5-Piece",
+    "brand": "Fit Simplify",
+    "category": "Sports",
+    "subCategory": "Strength Training",
+    "images": [
+      "https://images.unsplash.com/photo-1598289431512-b97b0917affc?w=600",
+      "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600"
+    ],
+    "price": 19.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 2900,
+    "stock": 280,
+    "rating": 4.4,
+    "createdAt": "2026-03-09T08:30:00Z",
+    "updatedAt": "2026-04-24T13:45:00Z"
+  },
+  {
+    "id": "prd-054",
+    "sku": "SPRT-WB-SS-1L",
+    "name": "Stainless Steel Water Bottle 1L",
+    "brand": "Hydro Flask",
+    "category": "Sports",
+    "subCategory": "Hydration",
+    "images": [
+      "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=600",
+      "https://images.unsplash.com/photo-1523362628745-0c100150b504?w=600"
+    ],
+    "price": 27.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 3600,
+    "stock": 320,
+    "rating": 4.6,
+    "createdAt": "2026-03-10T09:15:00Z",
+    "updatedAt": "2026-04-25T14:00:00Z"
+  },
+  {
+    "id": "prd-055",
+    "sku": "SPRT-JR-SPD-BLK",
+    "name": "Jump Rope Speed",
+    "brand": "Crossrope",
+    "category": "Sports",
+    "subCategory": "Cardio",
+    "images": [
+      "https://images.unsplash.com/photo-1434682881908-b43d0467b798?w=600",
+      "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600"
+    ],
+    "price": 12.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 2100,
+    "stock": 450,
+    "rating": 4.3,
+    "createdAt": "2026-03-11T10:00:00Z",
+    "updatedAt": "2026-04-23T15:30:00Z"
+  },
+  {
+    "id": "prd-056",
+    "sku": "OUTD-TN-4P-GRN",
+    "name": "Camping Tent 4-Person",
+    "brand": "Coleman",
+    "category": "Outdoor",
+    "subCategory": "Camping",
+    "images": [
+      "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=600",
+      "https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?w=600"
+    ],
+    "price": 189.99,
+    "compareAtPrice": 249.99,
+    "discountPercent": 24,
+    "salesCount": 230,
+    "stock": 30,
+    "rating": 4.4,
+    "createdAt": "2026-03-12T11:30:00Z",
+    "updatedAt": "2026-04-12T09:00:00Z"
+  },
+  {
+    "id": "prd-057",
+    "sku": "OUTD-SB-N5-BLU",
+    "name": "Sleeping Bag -5°C",
+    "brand": "Marmot",
+    "category": "Outdoor",
+    "subCategory": "Camping",
+    "images": [
+      "https://images.unsplash.com/photo-1504851149312-7a075b496cc7?w=600",
+      "https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?w=600"
+    ],
+    "price": 79.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 560,
+    "stock": 55,
+    "rating": 4.5,
+    "createdAt": "2026-03-13T12:00:00Z",
+    "updatedAt": "2026-04-18T10:30:00Z"
+  },
+  {
+    "id": "prd-058",
+    "sku": "OUTD-LN-LED-BLK",
+    "name": "LED Camping Lantern",
+    "brand": "Black Diamond",
+    "category": "Outdoor",
+    "subCategory": "Lighting",
+    "images": [
+      "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=600",
+      "https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?w=600"
+    ],
+    "price": 24.99,
+    "compareAtPrice": 34.99,
+    "discountPercent": 29,
+    "salesCount": 1450,
+    "stock": 160,
+    "rating": 4.3,
+    "createdAt": "2026-03-14T13:15:00Z",
+    "updatedAt": "2026-04-21T11:45:00Z"
+  },
+  {
+    "id": "prd-059",
+    "sku": "OUTD-ST-PRT-BLK",
+    "name": "Portable Camping Stove",
+    "brand": "Jetboil",
+    "category": "Outdoor",
+    "subCategory": "Camping",
+    "images": [
+      "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=600",
+      "https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?w=600"
+    ],
+    "price": 49.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 780,
+    "stock": 75,
+    "rating": 4.6,
+    "createdAt": "2026-03-15T14:00:00Z",
+    "updatedAt": "2026-04-19T13:00:00Z"
+  },
+  {
+    "id": "prd-060",
+    "sku": "OUTD-TP-PAIR-BLK",
+    "name": "Trekking Poles Pair",
+    "brand": "Black Diamond",
+    "category": "Outdoor",
+    "subCategory": "Hiking",
+    "images": [
+      "https://images.unsplash.com/photo-1551632811-561732d1e306?w=600",
+      "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=600"
+    ],
+    "price": 59.99,
+    "compareAtPrice": 79.99,
+    "discountPercent": 25,
+    "salesCount": 670,
+    "stock": 90,
+    "rating": 4.4,
+    "createdAt": "2026-03-16T15:30:00Z",
+    "updatedAt": "2026-04-22T14:15:00Z"
+  },
+  {
+    "id": "prd-061",
+    "sku": "TOYS-BB-500PC",
+    "name": "Building Blocks 500-Piece Set",
+    "brand": "LEGO",
+    "category": "Toys",
+    "subCategory": "Building Sets",
+    "images": [
+      "https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=600",
+      "https://images.unsplash.com/photo-1560961911-ba7ef651a56c?w=600"
+    ],
+    "price": 39.99,
+    "compareAtPrice": 49.99,
+    "discountPercent": 20,
+    "salesCount": 1890,
+    "stock": 200,
+    "rating": 4.7,
+    "createdAt": "2026-03-17T16:00:00Z",
+    "updatedAt": "2026-04-24T09:30:00Z"
+  },
+  {
+    "id": "prd-062",
+    "sku": "TOYS-RC-CAR-RED",
+    "name": "Remote Control Car",
+    "brand": "Hot Wheels",
+    "category": "Toys",
+    "subCategory": "Remote Control",
+    "images": [
+      "https://images.unsplash.com/photo-1594787318286-3d835c1d207f?w=600",
+      "https://images.unsplash.com/photo-1581235720704-06d3acfcb36f?w=600"
+    ],
+    "price": 49.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 920,
+    "stock": 85,
+    "rating": 4.2,
+    "createdAt": "2026-03-18T08:45:00Z",
+    "updatedAt": "2026-04-20T12:00:00Z"
+  },
+  {
+    "id": "prd-063",
+    "sku": "TOYS-PZ-1000PC",
+    "name": "1000-Piece Puzzle Landscape",
+    "brand": "Ravensburger",
+    "category": "Toys",
+    "subCategory": "Puzzles",
+    "images": [
+      "https://images.unsplash.com/photo-1586165368502-1bad197a6461?w=600",
+      "https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?w=600"
+    ],
+    "price": 19.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 1340,
+    "stock": 150,
+    "rating": 4.5,
+    "createdAt": "2026-03-19T09:30:00Z",
+    "updatedAt": "2026-04-21T13:30:00Z"
+  },
+  {
+    "id": "prd-064",
+    "sku": "TOYS-PL-BEAR-30CM",
+    "name": "Plush Bear 30cm",
+    "brand": "Build-A-Bear",
+    "category": "Toys",
+    "subCategory": "Plush",
+    "images": [
+      "https://images.unsplash.com/photo-1562040506-a9b32cb51b94?w=600",
+      "https://images.unsplash.com/photo-1559454403-b8fb88521f11?w=600"
+    ],
+    "price": 24.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 2100,
+    "stock": 180,
+    "rating": 4.6,
+    "createdAt": "2026-03-20T10:00:00Z",
+    "updatedAt": "2026-04-23T14:45:00Z"
+  },
+  {
+    "id": "prd-065",
+    "sku": "TOYS-BG-CATAN",
+    "name": "Board Game Strategy",
+    "brand": "Catan Studio",
+    "category": "Toys",
+    "subCategory": "Board Games",
+    "images": [
+      "https://images.unsplash.com/photo-1610890716171-6b1bb98ffd09?w=600",
+      "https://images.unsplash.com/photo-1606503153255-59d8b8b5b6e1?w=600"
+    ],
+    "price": 44.99,
+    "compareAtPrice": 59.99,
+    "discountPercent": 25,
+    "salesCount": 780,
+    "stock": 70,
+    "rating": 4.8,
+    "createdAt": "2026-03-21T11:15:00Z",
+    "updatedAt": "2026-04-19T15:00:00Z"
+  },
+  {
+    "id": "prd-066",
+    "sku": "GROC-GT-ORG-100BAG",
+    "name": "Organic Green Tea 100 Bags",
+    "brand": "Twinings",
+    "category": "Grocery",
+    "subCategory": "Beverages",
+    "images": [
+      "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=600",
+      "https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=600"
+    ],
+    "price": 14.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 3200,
+    "stock": 400,
+    "rating": 4.5,
+    "createdAt": "2026-03-22T12:00:00Z",
+    "updatedAt": "2026-04-26T10:15:00Z"
+  },
+  {
+    "id": "prd-067",
+    "sku": "GROC-OO-EV-1L",
+    "name": "Extra Virgin Olive Oil 1L",
+    "brand": "Bertolli",
+    "category": "Grocery",
+    "subCategory": "Cooking Oil",
+    "images": [
+      "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=600",
+      "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600"
+    ],
+    "price": 22.99,
+    "compareAtPrice": 28.99,
+    "discountPercent": 21,
+    "salesCount": 1670,
+    "stock": 150,
+    "rating": 4.4,
+    "createdAt": "2026-03-23T13:30:00Z",
+    "updatedAt": "2026-04-22T11:30:00Z"
+  },
+  {
+    "id": "prd-068",
+    "sku": "GROC-DC-85-200G",
+    "name": "Dark Chocolate 85% 200g",
+    "brand": "Lindt",
+    "category": "Grocery",
+    "subCategory": "Snacks",
+    "images": [
+      "https://images.unsplash.com/photo-1549007994-cb92caebd54b?w=600",
+      "https://images.unsplash.com/photo-1511381939415-e44015466834?w=600"
+    ],
+    "price": 8.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 4100,
+    "stock": 350,
+    "rating": 4.6,
+    "createdAt": "2026-03-24T14:00:00Z",
+    "updatedAt": "2026-04-25T12:00:00Z"
+  },
+  {
+    "id": "prd-069",
+    "sku": "GROC-HN-ORG-500G",
+    "name": "Organic Honey 500g",
+    "brand": "Manuka Health",
+    "category": "Grocery",
+    "subCategory": "Condiments",
+    "images": [
+      "https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=600",
+      "https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?w=600"
+    ],
+    "price": 16.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 1890,
+    "stock": 220,
+    "rating": 4.7,
+    "createdAt": "2026-03-25T15:15:00Z",
+    "updatedAt": "2026-04-24T13:15:00Z"
+  },
+  {
+    "id": "prd-070",
+    "sku": "GROC-CF-INST-200G",
+    "name": "Instant Coffee 200g",
+    "brand": "Nescafé",
+    "category": "Grocery",
+    "subCategory": "Beverages",
+    "images": [
+      "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600",
+      "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600"
+    ],
+    "price": 12.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 5600,
+    "stock": 500,
+    "rating": 4.3,
+    "createdAt": "2026-03-26T16:00:00Z",
+    "updatedAt": "2026-04-26T09:45:00Z"
+  },
+  {
+    "id": "prd-071",
+    "sku": "BABY-DP-M-100PC",
+    "name": "Baby Diapers Size M 100pcs",
+    "brand": "Pampers",
+    "category": "Baby",
+    "subCategory": "Diapers",
+    "images": [
+      "https://images.unsplash.com/photo-1555252333-9f8e92e65df9?w=600",
+      "https://images.unsplash.com/photo-1519689680058-324335c77eba?w=600"
+    ],
+    "price": 34.99,
+    "compareAtPrice": 44.99,
+    "discountPercent": 22,
+    "salesCount": 2300,
+    "stock": 180,
+    "rating": 4.5,
+    "createdAt": "2026-03-27T08:30:00Z",
+    "updatedAt": "2026-04-23T10:00:00Z"
+  },
+  {
+    "id": "prd-072",
+    "sku": "BABY-ST-LGT-GRY",
+    "name": "Baby Stroller Lightweight",
+    "brand": "Baby Jogger",
+    "category": "Baby",
+    "subCategory": "Strollers",
+    "images": [
+      "https://images.unsplash.com/photo-1591088398332-8a7791972843?w=600",
+      "https://images.unsplash.com/photo-1519689680058-324335c77eba?w=600"
+    ],
+    "price": 249.99,
+    "compareAtPrice": 299.99,
+    "discountPercent": 17,
+    "salesCount": 340,
+    "stock": 20,
+    "rating": 4.4,
+    "createdAt": "2026-03-28T09:15:00Z",
+    "updatedAt": "2026-04-15T11:00:00Z"
+  },
+  {
+    "id": "prd-073",
+    "sku": "BABY-MN-VID-WHT",
+    "name": "Baby Monitor Video",
+    "brand": "Nanit",
+    "category": "Baby",
+    "subCategory": "Baby Monitors",
+    "images": [
+      "https://images.unsplash.com/photo-1519689680058-324335c77eba?w=600",
+      "https://images.unsplash.com/photo-1555252333-9f8e92e65df9?w=600"
+    ],
+    "price": 129.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 560,
+    "stock": 45,
+    "rating": 4.3,
+    "createdAt": "2026-03-29T10:00:00Z",
+    "updatedAt": "2026-04-18T12:30:00Z"
+  },
+  {
+    "id": "prd-074",
+    "sku": "BABY-BT-AC-4PC",
+    "name": "Baby Bottle Set Anti-Colic",
+    "brand": "Dr. Brown's",
+    "category": "Baby",
+    "subCategory": "Feeding",
+    "images": [
+      "https://images.unsplash.com/photo-1591088398332-8a7791972843?w=600",
+      "https://images.unsplash.com/photo-1519689680058-324335c77eba?w=600"
+    ],
+    "price": 29.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 1450,
+    "stock": 200,
+    "rating": 4.6,
+    "createdAt": "2026-03-30T11:30:00Z",
+    "updatedAt": "2026-04-21T14:00:00Z"
+  },
+  {
+    "id": "prd-075",
+    "sku": "BABY-WP-800PC",
+    "name": "Baby Wipes 800pcs",
+    "brand": "WaterWipes",
+    "category": "Baby",
+    "subCategory": "Wipes",
+    "images": [
+      "https://images.unsplash.com/photo-1555252333-9f8e92e65df9?w=600",
+      "https://images.unsplash.com/photo-1519689680058-324335c77eba?w=600"
+    ],
+    "price": 19.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 3800,
+    "stock": 600,
+    "rating": 4.7,
+    "createdAt": "2026-03-31T12:00:00Z",
+    "updatedAt": "2026-04-25T15:30:00Z"
+  },
+  {
+    "id": "prd-076",
+    "sku": "PET-DF-DRY-10KG",
+    "name": "Pet Food Dog Dry 10kg",
+    "brand": "Royal Canin",
+    "category": "Pet Supplies",
+    "subCategory": "Dog Food",
+    "images": [
+      "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?w=600",
+      "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=600"
+    ],
+    "price": 54.99,
+    "compareAtPrice": 69.99,
+    "discountPercent": 21,
+    "salesCount": 1890,
+    "stock": 90,
+    "rating": 4.5,
+    "createdAt": "2026-04-01T13:15:00Z",
+    "updatedAt": "2026-04-22T09:00:00Z"
+  },
+  {
+    "id": "prd-077",
+    "sku": "PET-CL-CLM-10L",
+    "name": "Cat Litter Clumping 10L",
+    "brand": "Arm & Hammer",
+    "category": "Pet Supplies",
+    "subCategory": "Cat Litter",
+    "images": [
+      "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=600",
+      "https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=600"
+    ],
+    "price": 18.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 2600,
+    "stock": 250,
+    "rating": 4.3,
+    "createdAt": "2026-04-02T14:00:00Z",
+    "updatedAt": "2026-04-24T10:45:00Z"
+  },
+  {
+    "id": "prd-078",
+    "sku": "PET-LS-RET-BLK",
+    "name": "Dog Leash Retractable",
+    "brand": "Flexi",
+    "category": "Pet Supplies",
+    "subCategory": "Dog Accessories",
+    "images": [
+      "https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=600",
+      "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=600"
+    ],
+    "price": 24.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 1670,
+    "stock": 180,
+    "rating": 4.4,
+    "createdAt": "2026-04-03T15:30:00Z",
+    "updatedAt": "2026-04-23T11:15:00Z"
+  },
+  {
+    "id": "prd-079",
+    "sku": "PET-SP-CAT-BGE",
+    "name": "Cat Scratching Post",
+    "brand": "PetFusion",
+    "category": "Pet Supplies",
+    "subCategory": "Cat Accessories",
+    "images": [
+      "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=600",
+      "https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=600"
+    ],
+    "price": 39.99,
+    "compareAtPrice": 49.99,
+    "discountPercent": 20,
+    "salesCount": 890,
+    "stock": 65,
+    "rating": 4.2,
+    "createdAt": "2026-04-04T16:00:00Z",
+    "updatedAt": "2026-04-20T13:30:00Z"
+  },
+  {
+    "id": "prd-080",
+    "sku": "PET-BD-ORTH-GRY",
+    "name": "Pet Bed Orthopedic",
+    "brand": "Big Barker",
+    "category": "Pet Supplies",
+    "subCategory": "Pet Beds",
+    "images": [
+      "https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=600",
+      "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=600"
+    ],
+    "price": 59.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 560,
+    "stock": 55,
+    "rating": 4.5,
+    "createdAt": "2026-04-05T08:30:00Z",
+    "updatedAt": "2026-04-19T14:45:00Z"
+  },
+  {
+    "id": "prd-081",
+    "sku": "AUTO-PM-MAG-BLK",
+    "name": "Car Phone Mount Magnetic",
+    "brand": "iOttie",
+    "category": "Automotive",
+    "subCategory": "Car Accessories",
+    "images": [
+      "https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=600",
+      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600"
+    ],
+    "price": 19.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 3400,
+    "stock": 400,
+    "rating": 4.3,
+    "createdAt": "2026-04-06T09:15:00Z",
+    "updatedAt": "2026-04-25T16:00:00Z"
+  },
+  {
+    "id": "prd-082",
+    "sku": "AUTO-DC-1080P-BLK",
+    "name": "Dash Cam 1080P",
+    "brand": "Garmin",
+    "category": "Automotive",
+    "subCategory": "Dash Cameras",
+    "images": [
+      "https://images.unsplash.com/photo-1502877338535-766e1452684a?w=600",
+      "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=600"
+    ],
+    "price": 89.99,
+    "compareAtPrice": 119.99,
+    "discountPercent": 25,
+    "salesCount": 780,
+    "stock": 75,
+    "rating": 4.4,
+    "createdAt": "2026-04-07T10:00:00Z",
+    "updatedAt": "2026-04-21T12:00:00Z"
+  },
+  {
+    "id": "prd-083",
+    "sku": "AUTO-VC-PRT-BLK",
+    "name": "Car Vacuum Portable",
+    "brand": "Black+Decker",
+    "category": "Automotive",
+    "subCategory": "Car Care",
+    "images": [
+      "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600",
+      "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=600"
+    ],
+    "price": 49.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 1120,
+    "stock": 120,
+    "rating": 4.2,
+    "createdAt": "2026-04-08T11:30:00Z",
+    "updatedAt": "2026-04-22T13:15:00Z"
+  },
+  {
+    "id": "prd-084",
+    "sku": "AUTO-TG-DIG-BLK",
+    "name": "Tire Pressure Gauge Digital",
+    "brand": "AstroAI",
+    "category": "Automotive",
+    "subCategory": "Car Tools",
+    "images": [
+      "https://images.unsplash.com/photo-1580273916550-e323be2ae537?w=600",
+      "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=600"
+    ],
+    "price": 14.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 2300,
+    "stock": 300,
+    "rating": 4.5,
+    "createdAt": "2026-04-09T12:00:00Z",
+    "updatedAt": "2026-04-24T14:30:00Z"
+  },
+  {
+    "id": "prd-085",
+    "sku": "AUTO-SO-BLK-UNI",
+    "name": "Car Seat Organizer",
+    "brand": "High Road",
+    "category": "Automotive",
+    "subCategory": "Car Accessories",
+    "images": [
+      "https://images.unsplash.com/photo-1502877338535-766e1452684a?w=600",
+      "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=600"
+    ],
+    "price": 22.99,
+    "compareAtPrice": 29.99,
+    "discountPercent": 23,
+    "salesCount": 890,
+    "stock": 160,
+    "rating": 4.1,
+    "createdAt": "2026-04-10T13:45:00Z",
+    "updatedAt": "2026-04-20T15:00:00Z"
+  },
+  {
+    "id": "prd-086",
+    "sku": "GARD-HS-EXP-30M",
+    "name": "Garden Hose 30m Expandable",
+    "brand": "Flexi Hose",
+    "category": "Garden",
+    "subCategory": "Watering",
+    "images": [
+      "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600",
+      "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=600"
+    ],
+    "price": 34.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 1450,
+    "stock": 130,
+    "rating": 4.3,
+    "createdAt": "2026-04-11T14:00:00Z",
+    "updatedAt": "2026-04-23T16:15:00Z"
+  },
+  {
+    "id": "prd-087",
+    "sku": "GARD-PP-CER-3PC",
+    "name": "Plant Pot Ceramic Set of 3",
+    "brand": "Elho",
+    "category": "Garden",
+    "subCategory": "Planters",
+    "images": [
+      "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=600",
+      "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600"
+    ],
+    "price": 27.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 1890,
+    "stock": 200,
+    "rating": 4.4,
+    "createdAt": "2026-04-12T15:15:00Z",
+    "updatedAt": "2026-04-25T10:30:00Z"
+  },
+  {
+    "id": "prd-088",
+    "sku": "GARD-TL-10PC",
+    "name": "Garden Tools Set 10-Piece",
+    "brand": "Fiskars",
+    "category": "Garden",
+    "subCategory": "Garden Tools",
+    "images": [
+      "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600",
+      "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=600"
+    ],
+    "price": 44.99,
+    "compareAtPrice": 59.99,
+    "discountPercent": 25,
+    "salesCount": 670,
+    "stock": 85,
+    "rating": 4.5,
+    "createdAt": "2026-04-13T16:00:00Z",
+    "updatedAt": "2026-04-21T11:00:00Z"
+  },
+  {
+    "id": "prd-089",
+    "sku": "GARD-BF-HNG-RED",
+    "name": "Bird Feeder Hanging",
+    "brand": "Perky-Pet",
+    "category": "Garden",
+    "subCategory": "Wildlife",
+    "images": [
+      "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600",
+      "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=600"
+    ],
+    "price": 16.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 2100,
+    "stock": 220,
+    "rating": 4.2,
+    "createdAt": "2026-04-14T08:30:00Z",
+    "updatedAt": "2026-04-24T12:45:00Z"
+  },
+  {
+    "id": "prd-090",
+    "sku": "GARD-SL-4PK-WHT",
+    "name": "Solar Garden Lights 4-Pack",
+    "brand": "GIGALUMI",
+    "category": "Garden",
+    "subCategory": "Outdoor Lighting",
+    "images": [
+      "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600",
+      "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=600"
+    ],
+    "price": 29.99,
+    "compareAtPrice": 39.99,
+    "discountPercent": 25,
+    "salesCount": 1340,
+    "stock": 150,
+    "rating": 4.3,
+    "createdAt": "2026-04-15T09:15:00Z",
+    "updatedAt": "2026-04-22T14:00:00Z"
+  },
+  {
+    "id": "prd-091",
+    "sku": "ELEC-TR-BT-BLK",
+    "name": "Bluetooth Tracker Key Finder",
+    "brand": "Tile",
+    "category": "Electronics",
+    "subCategory": "Trackers",
+    "images": [
+      "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=600",
+      "https://images.unsplash.com/photo-1609592424824-9a6a6d6c6e6e?w=600"
+    ],
+    "price": 29.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 2600,
+    "stock": 280,
+    "rating": 4.4,
+    "createdAt": "2026-04-16T10:00:00Z",
+    "updatedAt": "2026-04-25T13:30:00Z"
+  },
+  {
+    "id": "prd-092",
+    "sku": "ELEC-SP-WIFI-4PK",
+    "name": "Smart Plug WiFi 4-Pack",
+    "brand": "TP-Link",
+    "category": "Electronics",
+    "subCategory": "Smart Home",
+    "images": [
+      "https://images.unsplash.com/photo-1558002038-1055907df827?w=600",
+      "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=600"
+    ],
+    "price": 34.99,
+    "compareAtPrice": 44.99,
+    "discountPercent": 22,
+    "salesCount": 1890,
+    "stock": 190,
+    "rating": 4.5,
+    "createdAt": "2026-04-17T11:15:00Z",
+    "updatedAt": "2026-04-23T15:00:00Z"
+  },
+  {
+    "id": "prd-093",
+    "sku": "ELEC-WC-15W-BLK",
+    "name": "Wireless Charger Pad 15W",
+    "brand": "Anker",
+    "category": "Accessories",
+    "subCategory": "Chargers",
+    "images": [
+      "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=600",
+      "https://images.unsplash.com/photo-1610792516307-ea5acd9c3b00?w=600"
+    ],
+    "price": 24.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 3100,
+    "stock": 310,
+    "rating": 4.3,
+    "createdAt": "2026-04-18T12:30:00Z",
+    "updatedAt": "2026-04-26T11:15:00Z"
+  },
+  {
+    "id": "prd-094",
+    "sku": "ELEC-HDMI-21-2M",
+    "name": "HDMI Cable 2.1 8K 2m",
+    "brand": "Belkin",
+    "category": "Accessories",
+    "subCategory": "Cables",
+    "images": [
+      "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=600",
+      "https://images.unsplash.com/photo-1610792516307-ea5acd9c3b00?w=600"
+    ],
+    "price": 18.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 4200,
+    "stock": 420,
+    "rating": 4.6,
+    "createdAt": "2026-04-19T13:00:00Z",
+    "updatedAt": "2026-04-26T12:00:00Z"
+  },
+  {
+    "id": "prd-095",
+    "sku": "ELEC-WC-1080P-MIC",
+    "name": "Webcam 1080P with Microphone",
+    "brand": "Logitech",
+    "category": "Electronics",
+    "subCategory": "Peripherals",
+    "images": [
+      "https://images.unsplash.com/photo-1587826080692-f439cd0b70da?w=600",
+      "https://images.unsplash.com/photo-1593508512255-86ab42a8e620?w=600"
+    ],
+    "price": 59.99,
+    "compareAtPrice": 79.99,
+    "discountPercent": 25,
+    "salesCount": 950,
+    "stock": 95,
+    "rating": 4.4,
+    "createdAt": "2026-04-20T14:15:00Z",
+    "updatedAt": "2026-04-24T16:30:00Z"
+  },
+  {
+    "id": "prd-096",
+    "sku": "ELEC-LS-ALUM-SLV",
+    "name": "Laptop Stand Aluminum",
+    "brand": "Rain Design",
+    "category": "Accessories",
+    "subCategory": "Stands",
+    "images": [
+      "https://images.unsplash.com/photo-1587826080692-f439cd0b70da?w=600",
+      "https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?w=600"
+    ],
+    "price": 39.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 1400,
+    "stock": 140,
+    "rating": 4.5,
+    "createdAt": "2026-04-21T15:00:00Z",
+    "updatedAt": "2026-04-25T14:45:00Z"
+  },
+  {
+    "id": "prd-097",
+    "sku": "ELEC-SSD-1TB-USBC",
+    "name": "External SSD 1TB USB-C",
+    "brand": "Samsung",
+    "category": "Electronics",
+    "subCategory": "Storage",
+    "images": [
+      "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=600",
+      "https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?w=600"
+    ],
+    "price": 109.99,
+    "compareAtPrice": 139.99,
+    "discountPercent": 21,
+    "salesCount": 680,
+    "stock": 70,
+    "rating": 4.7,
+    "createdAt": "2026-04-22T16:30:00Z",
+    "updatedAt": "2026-04-26T15:00:00Z"
+  },
+  {
+    "id": "prd-098",
+    "sku": "ELEC-ML-BAR-SCR",
+    "name": "Monitor Light Bar Screen",
+    "brand": "BenQ",
+    "category": "Accessories",
+    "subCategory": "Lighting",
+    "images": [
+      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=600",
+      "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?w=600"
+    ],
+    "price": 49.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 1100,
+    "stock": 110,
+    "rating": 4.4,
+    "createdAt": "2026-04-23T08:45:00Z",
+    "updatedAt": "2026-04-26T16:15:00Z"
+  },
+  {
+    "id": "prd-099",
+    "sku": "ELEC-NM-DIG-BLK",
+    "name": "Noise Meter Digital",
+    "brand": "Extech",
+    "category": "Electronics",
+    "subCategory": "Test Equipment",
+    "images": [
+      "https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=600",
+      "https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=600"
+    ],
+    "price": 34.99,
+    "compareAtPrice": null,
+    "discountPercent": 0,
+    "salesCount": 340,
+    "stock": 60,
+    "rating": 4.2,
+    "createdAt": "2026-04-24T09:30:00Z",
+    "updatedAt": "2026-04-26T09:00:00Z"
+  },
+  {
+    "id": "prd-100",
+    "sku": "ELEC-LK-CAM-KIT",
+    "name": "Phone Camera Lens Kit",
+    "brand": "Moment",
+    "category": "Accessories",
+    "subCategory": "Photography",
+    "images": [
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=600",
+      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=600"
+    ],
+    "price": 27.99,
+    "compareAtPrice": 39.99,
+    "discountPercent": 29,
+    "salesCount": 1670,
+    "stock": 230,
+    "rating": 4.3,
+    "createdAt": "2026-04-25T10:15:00Z",
+    "updatedAt": "2026-04-26T10:30:00Z"
+  }
+]

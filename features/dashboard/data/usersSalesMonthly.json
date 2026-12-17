@@ -1,0 +1,14 @@
+[
+  { "monthKey": "2026-01", "label": "JAN", "sales": 320, "users": 410 },
+  { "monthKey": "2026-02", "label": "FEB", "sales": 1280, "users": 890 },
+  { "monthKey": "2026-03", "label": "MAR", "sales": 1160, "users": 1050 },
+  { "monthKey": "2026-04", "label": "APR", "sales": 680, "users": 1240 },
+  { "monthKey": "2026-05", "label": "MAY", "sales": 920, "users": 1490 },
+  { "monthKey": "2026-06", "label": "JUN", "sales": 940, "users": 1720 },
+  { "monthKey": "2026-07", "label": "JUL", "sales": 510, "users": 1980 },
+  { "monthKey": "2026-08", "label": "AUG", "sales": 1120, "users": 2160 },
+  { "monthKey": "2026-09", "label": "SEP", "sales": 2343, "users": 2580 },
+  { "monthKey": "2026-10", "label": "OCT", "sales": 3380, "users": 3120 },
+  { "monthKey": "2026-11", "label": "NOV", "sales": 2110, "users": 3690 },
+  { "monthKey": "2026-12", "label": "DEC", "sales": 5240, "users": 4420 }
+]

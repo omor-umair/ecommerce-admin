@@ -1,0 +1,161 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Category {
+  id           Int      @id @default(autoincrement())
+  name         String
+  slug         String   @unique
+  description  String?
+  image        String?
+  status       String   @default("Active")
+  isFeatured   Boolean  @default(false)
+  sortOrder    Int      @default(1)
+  productCount Int      @default(0)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+// model Product {
+//   id              String   @id @default(cuid())
+//   sku             String?  @unique
+//   name            String
+//   brand           String?
+//   category        String?
+//   subCategory     String?
+//   images          String[] @default([])
+//   price           Float    @default(0)
+//   compareAtPrice  Float?
+//   discountPercent Int      @default(0)
+//   salesCount      Int      @default(0)
+//   stock           Int      @default(0)
+//   rating          Float    @default(0)
+//   status          String?
+//   createdAt       DateTime @default(now())
+//   updatedAt       DateTime @updatedAt
+// }
+// model Product {
+//   id              String   @id @default(cuid())
+//   sku             String?  @unique
+//   name            String
+//   brand           String?
+//   category        String?
+//   subCategory     String?
+//   unit            String?
+//   weight          String?
+//   description     String?
+//   images          String[] @default([])
+//   sizes           String[] @default([])
+//   colors          String[] @default([])
+//   price           Float    @default(0)
+//   compareAtPrice  Float?
+//   discountPercent Int      @default(0)
+//   salesCount      Int      @default(0)
+//   stock           Int      @default(0)
+//   rating          Float    @default(0)
+//   reviewCount     Int      @default(0)
+//   onSale          Boolean  @default(false)
+//   freeShipping    Boolean  @default(false)
+//   isPopular       Boolean  @default(false)
+//   status          String?  @default("Active")
+//   createdAt       DateTime @default(now())
+//   updatedAt       DateTime @updatedAt
+// }
+
+model Product {
+  id             Int      @id @default(autoincrement())
+  sku            String?  @unique
+  title          String
+  brand          String?
+  category       String?
+  subCategory    String?
+  unit           String?
+  weight         String?
+  description    String?
+  images         String[] @default([])
+  sizes          String[] @default([])
+  colors         String[] @default([])
+  price          Float    @default(0)
+  oldPrice       Float?
+  discount       Int      @default(0)
+  rating         Float    @default(0)
+  reviewCount    Int      @default(0)
+  stock          Int      @default(0)
+  salesCount     Int      @default(0)
+  onSale         Boolean  @default(false)
+  freeShipping   Boolean  @default(false)
+  isPopular      Boolean  @default(false)
+  status         String   @default("Active")
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+}
+
+model Order {
+  id            String   @id
+  customerName  String
+  customerEmail String?
+  itemsCount    Int      @default(1)
+  totalAmount   Float
+  paymentStatus String   @default("Pending")
+  status        String   @default("Pending")
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+}
+
+model DashboardMeta {
+  id       String          @id @default("default")
+  period   String          @default("Last 30 days")
+  currency String          @default("USD")
+  stats    DashboardStat[]
+}
+
+model DashboardStat {
+  id            String        @id
+  key           String
+  title         String
+  value         Float
+  format        String        @default("number")
+  changePercent Float         @default(0)
+  hint          String?
+  href          String?
+  sortOrder     Int           @default(1)
+  metaId        String        @default("default")
+  meta          DashboardMeta @relation(fields: [metaId], references: [id], onDelete: Cascade)
+}
+
+model MonthlyMetric {
+  id       Int    @id @default(autoincrement())
+  monthKey String @unique
+  label    String
+  sales    Int    @default(0)
+  users    Int    @default(0)
+}
+model AdminProfile {
+  id        String   @id @default("default")
+  fullName  String   @default("Admin User")
+  role      String   @default("Administrator")
+  email     String   @default("")
+  phone     String?
+  location  String?
+  bio       String?
+  avatar    String?
+  lastLogin DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+model User {
+  id          String   @id
+  name        String
+  email       String   @unique
+  phone       String?
+  avatarUrl   String?
+  role        String   @default("Customer")
+  status      String   @default("Active")
+  ordersCount Int      @default(0)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
